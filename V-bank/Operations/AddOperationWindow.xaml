@@ -1,0 +1,23 @@
+﻿<Window x:Class="V_bank.Operations.AddOperationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:V_bank.Operations"
+        mc:Ignorable="d"
+        Title="Добавить операцию" Height="302" Width="365">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="ID займа:" Margin="5" FontSize="16" />
+            <ComboBox x:Name="ZaemIdComboBox" Margin="5" Height="25" DisplayMemberPath="zaem_id" SelectedValuePath="zaem_id" />
+
+            <TextBlock Text="Сумма платежа:" Margin="5" FontSize="16" />
+            <TextBox x:Name="SummaTextBox" Margin="5" Height="25" />
+
+            <TextBlock Text="Дата платежа:" Margin="5" FontSize="16" />
+            <DatePicker x:Name="DateDatePicker" Margin="5" Height="25" />
+
+            <Button x:Name="AddButton" Content="Добавить" Margin="5 10" Click="AddButton_Click" FontSize="16" Height="25" />
+        </StackPanel>
+    </Grid>
+</Window>
